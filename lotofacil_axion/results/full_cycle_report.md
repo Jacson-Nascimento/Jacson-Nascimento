@@ -1,9 +1,9 @@
 # Modelo Axion Lotofácil 0.3, ciclo integral
 
-Execução: 2026-11-27T23:52:28.985416-03:00
-Histórico: concursos 1 a 3840, 3840 observações, de 2003-09-29 a 2026-11-27.
+Execução: 2026-12-01T06:33:24.283811-03:00
+Histórico: concursos 1 a 3842, 3842 observações, de 2003-09-29 a 2026-11-30.
 Fonte principal: https://gist.githubusercontent.com/jovakf1/0efbe4f3cfde6d4308ade85178f23e1a/raw/lotofacil.txt.
-SHA-256 da fonte bruta: `9d3ec5b7dc5f918d7e5b601ed163c3bd63fd70cd05a0c7e56ea1ae93f2addc5b`.
+SHA-256 da fonte bruta: `5247b00a7a6abb9fbcb995e228070bd983c8fa9adf3bba7a5c0120818807c461`.
 
 ## Desenho da validação
 
@@ -14,12 +14,12 @@ SHA-256 da fonte bruta: `9d3ec5b7dc5f918d7e5b601ed163c3bd63fd70cd05a0c7e56ea1ae9
 
 ## Resultados agregados fora da amostra
 
-- Previsões externas: 3340 em 9 blocos.
-- Aposta única: média 9.0440, IC95% [9.001796407185628, 9.08562874251497], p contra 9 = 0.03932.
-- Repetição do concurso anterior: média 8.9713, p contra 9 = 0.1752.
-- Carteira de 10: melhor jogo médio 10.8054.
-- Benchmark aleatório diversificado: 10.8847.
-- Diferença pareada modelo menos benchmark: -0.0793, IC95% [-0.10771586826347321, -0.05118562874251515], p = 3.666e-08.
+- Previsões externas: 3342 em 9 blocos.
+- Aposta única: média 9.0440, IC95% [9.002087073608617, 9.08617594254937], p contra 9 = 0.03932.
+- Repetição do concurso anterior: média 8.9716, p contra 9 = 0.1798.
+- Carteira de 10: melhor jogo médio 10.8049.
+- Benchmark aleatório diversificado: 10.8846.
+- Diferença pareada modelo menos benchmark: -0.0797, IC95% [-0.10877348892878533, -0.051320766008378385], p = 3.139e-08.
 
 ## Configurações selecionadas por bloco
 
@@ -31,7 +31,7 @@ SHA-256 da fonte bruta: `9d3ec5b7dc5f918d7e5b601ed163c3bd63fd70cd05a0c7e56ea1ae9
 - Bloco 6: concursos 2501 a 2900, `marg_w500_hlNone_pr100.0`, single 9.070, carteira 10.870, aleatória 10.886.
 - Bloco 7: concursos 2901 a 3300, `marg_w500_hlNone_pr100.0`, single 9.107, carteira 10.860, aleatória 10.884.
 - Bloco 8: concursos 3301 a 3700, `marg_w500_hlNone_pr100.0`, single 8.985, carteira 10.818, aleatória 10.888.
-- Bloco 9: concursos 3701 a 3840, `marg_w60_hl30.0_pr100.0`, single 8.971, carteira 10.771, aleatória 10.886.
+- Bloco 9: concursos 3701 a 3842, `marg_w60_hl30.0_pr100.0`, single 8.972, carteira 10.761, aleatória 10.883.
 
 ## Regimes e mudanças detectadas
 
@@ -41,12 +41,12 @@ SHA-256 da fonte bruta: `9d3ec5b7dc5f918d7e5b601ed163c3bd63fd70cd05a0c7e56ea1ae9
 
 ## Previsão prospectiva registrada
 
-- Próximo concurso: 3841.
-- Último concurso observado: 3840.
+- Próximo concurso: 3843.
+- Último concurso observado: 3842.
 - Configuração: `marg_w30_hlNone_pr100.0`.
-- Jogo de maior escore: 03 05 06 12 13 15 16 17 18 19 20 22 23 24 25.
-- Manifesto: `results/prediction_3841_manifest.json`.
-- Hash interno: `39c6c1621812ef54a2dd698143fda5f1cd5fc79354a3f63794a4554a425b9408`.
+- Jogo de maior escore: 03 05 06 12 13 14 15 16 17 18 20 22 23 24 25.
+- Manifesto: `results/prediction_3843_manifest.json`.
+- Hash interno: `4d67103abade448336b519c115f5fce2e824220c1c0f049758c7113dbfdced9e`.
 
 ## Conclusão metodológica
 

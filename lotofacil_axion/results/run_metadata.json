@@ -1,10 +1,10 @@
 {
   "source": {
     "primary": "https://gist.githubusercontent.com/jovakf1/0efbe4f3cfde6d4308ade85178f23e1a/raw/lotofacil.txt",
-    "raw_sha256": "3d78673e8334451ed70eb683e5a90113d24bba4b02327c1cd3ea5d43054fe6dc",
+    "raw_sha256": "421d56bc81b8bd4be7493ec0bb2d0d3fd357146fc19af34061f7987d4049a45b",
     "first_contest": 1,
-    "last_contest": 3846,
-    "n_contests": 3846,
+    "last_contest": 3848,
+    "n_contests": 3848,
     "official_crosscheck_count": 0
   },
   "change_points": {
@@ -16,44 +16,44 @@
     ]
   },
   "nested_summary": {
-    "n_outer_predictions": 3346,
+    "n_outer_predictions": 3348,
     "n_outer_folds": 9,
     "single": {
-      "mean": 9.044231918708906,
+      "mean": 9.044504181600956,
       "ci95": [
-        9.003578900179319,
-        9.085774058577407
+        9.002389486260453,
+        9.087514934289128
       ],
-      "mean_minus_random9": 0.04423191870890616,
-      "one_sample_t_p": 0.03805666849093651,
+      "mean_minus_random9": 0.044504181600955796,
+      "one_sample_t_p": 0.03679216561984203,
       "ge11": 379,
       "ge12": 58,
       "ge13": 7,
       "max": 13,
-      "mean_brier": 0.24016208512827766
+      "mean_brier": 0.24016144168089332
     },
     "repeat_previous": {
-      "mean": 8.97130902570233,
+      "mean": 8.971027479091996,
       "ci95": [
-        8.929766885833832,
-        9.013448894202032
+        8.930406212664277,
+        9.013440860215054
       ],
-      "one_sample_t_p": 0.17538887580046253
+      "one_sample_t_p": 0.17114695044305728
     },
     "portfolio10": {
-      "mean": 10.804542737597131,
+      "mean": 10.804360812425328,
       "ci95": [
-        10.777644949193066,
-        10.833233711894799
+        10.776284348864994,
+        10.831548685782556
       ],
-      "random_diversified_mean": 10.88450687387926,
-      "paired_difference": -0.07996413628212806,
+      "random_diversified_mean": 10.884516129032258,
+      "paired_difference": -0.08015531660692968,
       "paired_ci95": [
-        -0.10821338912133908,
-        -0.05090227136879874
+        -0.10831571087216263,
+        -0.051560931899641796
       ],
-      "paired_t_p": 2.7032131802473663e-08,
-      "ge11": 2157,
+      "paired_t_p": 2.4696153645684935e-08,
+      "ge11": 2158,
       "ge12": 601,
       "ge13": 53,
       "ge14": 4,
@@ -78,11 +78,11 @@
   },
   "final_manifest": {
     "model_version": "axion-lotofacil-0.3",
-    "next_contest": 3847,
-    "generated_at_utc": "2026-12-05T02:40:22.073125+00:00",
-    "generated_at_america_araguaina": "2026-12-04T23:40:22.081689-03:00",
-    "last_observed_contest": 3846,
-    "last_observed_date": "2026-12-04",
+    "next_contest": 3849,
+    "generated_at_utc": "2026-12-08T06:55:38.404610+00:00",
+    "generated_at_america_araguaina": "2026-12-08T03:55:38.405689-03:00",
+    "last_observed_contest": 3848,
+    "last_observed_date": "2026-12-07",
     "selected_config": {
       "name": "marg_w30_hlNone_pr100.0",
       "window": 30,
@@ -93,10 +93,9 @@
       "repeat_weight": 0.0
     },
     "top_game": [
-      2,
       3,
       5,
-      6,
+      7,
       10,
       12,
       13,
@@ -107,14 +106,14 @@
       21,
       22,
       23,
-      24
+      24,
+      25
     ],
     "portfolio": [
       [
-        2,
         3,
         5,
-        6,
+        7,
         10,
         12,
         13,
@@ -125,30 +124,31 @@
         21,
         22,
         23,
-        24
+        24,
+        25
       ],
       [
+        2,
         3,
         5,
-        7,
+        6,
+        8,
         9,
-        11,
-        12,
         13,
+        14,
         15,
         17,
         20,
         21,
         22,
         23,
-        24,
-        25
+        24
       ]
     ],
     "distance_minimum": 5,
     "universe_vertices_scored": 3268760,
     "seed": 20260723,
-    "manifest_sha256_without_self_hash": "dba307c61073ef1ac784563cc2d0b3be01d6d12ef7d030f50b68bef95c25c076"
+    "manifest_sha256_without_self_hash": "2c33718d56e93bdb6275b389e456d10944b61c9b7ce0626ea1e084233dd8f8b5"
   },
   "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
   "numpy": "2.5.5",

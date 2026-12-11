@@ -1,10 +1,10 @@
 {
   "source": {
     "primary": "https://gist.githubusercontent.com/jovakf1/0efbe4f3cfde6d4308ade85178f23e1a/raw/lotofacil.txt",
-    "raw_sha256": "4673a4cb7ac02cdadd43840981319e7580025be9cf97359eaf18536a39f41dbe",
+    "raw_sha256": "21ea0bf86aead61d9503be5cec2d5352a73646dc6d76209b2aa959eede2c72ad",
     "first_contest": 1,
-    "last_contest": 3849,
-    "n_contests": 3849,
+    "last_contest": 3851,
+    "n_contests": 3851,
     "official_crosscheck_count": 0
   },
   "change_points": {
@@ -16,44 +16,44 @@
     ]
   },
   "nested_summary": {
-    "n_outer_predictions": 3349,
+    "n_outer_predictions": 3351,
     "n_outer_folds": 9,
     "single": {
-      "mean": 9.044192296207823,
+      "mean": 9.04416592062071,
       "ci95": [
-        9.001791579575993,
-        9.086294416243655
+        9.002984183825724,
+        9.086839749328558
       ],
-      "mean_minus_random9": 0.04419229620782323,
-      "one_sample_t_p": 0.03809452721558212,
+      "mean_minus_random9": 0.04416592062071024,
+      "one_sample_t_p": 0.03813238997265306,
       "ge11": 379,
       "ge12": 58,
       "ge13": 7,
       "max": 13,
-      "mean_brier": 0.24016216473533897
+      "mean_brier": 0.2401608075919431
     },
     "repeat_previous": {
-      "mean": 8.970438936996118,
+      "mean": 8.970456580125335,
       "ci95": [
-        8.92772469393849,
-        9.011943863839953
+        8.927476872575351,
+        9.012541032527603
       ],
-      "one_sample_t_p": 0.16265518211556662
+      "one_sample_t_p": 0.16265516244325479
     },
     "portfolio10": {
-      "mean": 10.804120633024784,
+      "mean": 10.804237541032528,
       "ci95": [
-        10.776052553000897,
-        10.832188713048671
+        10.776484631453297,
+        10.831997911071321
       ],
-      "random_diversified_mean": 10.884550612123022,
-      "paired_difference": -0.08042997909823846,
+      "random_diversified_mean": 10.884464339003284,
+      "paired_difference": -0.08022679797075516,
       "paired_ci95": [
-        -0.10854732756046598,
-        -0.05160794266945375
+        -0.1082306774097286,
+        -0.05117129215159673
       ],
-      "paired_t_p": 2.205432129048222e-08,
-      "ge11": 2158,
+      "paired_t_p": 2.3499590106177906e-08,
+      "ge11": 2160,
       "ge12": 601,
       "ge13": 53,
       "ge14": 4,
@@ -78,11 +78,11 @@
   },
   "final_manifest": {
     "model_version": "axion-lotofacil-0.3",
-    "next_contest": 3850,
-    "generated_at_utc": "2026-12-09T05:01:25.188589+00:00",
-    "generated_at_america_araguaina": "2026-12-09T02:01:25.189021-03:00",
-    "last_observed_contest": 3849,
-    "last_observed_date": "2026-12-08",
+    "next_contest": 3852,
+    "generated_at_utc": "2026-12-11T10:34:49.424463+00:00",
+    "generated_at_america_araguaina": "2026-12-11T07:34:49.431313-03:00",
+    "last_observed_contest": 3851,
+    "last_observed_date": "2026-12-10",
     "selected_config": {
       "name": "marg_w30_hlNone_pr100.0",
       "window": 30,
@@ -93,11 +93,11 @@
       "repeat_weight": 0.0
     },
     "top_game": [
-      2,
       3,
       5,
+      7,
+      8,
       10,
-      12,
       13,
       15,
       16,
@@ -111,11 +111,11 @@
     ],
     "portfolio": [
       [
-        2,
         3,
         5,
+        7,
+        8,
         10,
-        12,
         13,
         15,
         16,
@@ -128,36 +128,36 @@
         24
       ],
       [
-        3,
+        2,
+        4,
         5,
-        7,
-        8,
-        9,
-        10,
         11,
+        12,
         13,
         14,
         15,
+        16,
         17,
         18,
+        20,
         21,
         23,
-        25
+        24
       ],
       [
         1,
+        2,
         3,
         4,
         5,
-        6,
-        7,
         8,
+        9,
+        10,
+        12,
         13,
         15,
         17,
-        18,
         21,
-        22,
         23,
         24
       ]
@@ -165,7 +165,7 @@
     "distance_minimum": 5,
     "universe_vertices_scored": 3268760,
     "seed": 20260723,
-    "manifest_sha256_without_self_hash": "12cac0aecb1f836cca9656d137572bdb92c77a46f02cdba1242007ee3081f7b3"
+    "manifest_sha256_without_self_hash": "b97afd6f040aa89e78cca255101cb305a9e4c2782e388e18af8c1542eb75dba3"
   },
   "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
   "numpy": "2.5.5",

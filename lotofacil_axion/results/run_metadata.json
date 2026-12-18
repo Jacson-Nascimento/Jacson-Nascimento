@@ -1,10 +1,10 @@
 {
   "source": {
     "primary": "https://gist.githubusercontent.com/jovakf1/0efbe4f3cfde6d4308ade85178f23e1a/raw/lotofacil.txt",
-    "raw_sha256": "93acbb35cc0736acd86a3b78d41f1d14792d9e120985cb00ea76964dab02372f",
+    "raw_sha256": "f98da0d614d8f5e461b51ef953e6f3b6773a0701d13c269eec0357f954d7361a",
     "first_contest": 1,
-    "last_contest": 3856,
-    "n_contests": 3856,
+    "last_contest": 3857,
+    "n_contests": 3857,
     "official_crosscheck_count": 0
   },
   "change_points": {
@@ -16,43 +16,43 @@
     ]
   },
   "nested_summary": {
-    "n_outer_predictions": 3356,
+    "n_outer_predictions": 3357,
     "n_outer_folds": 9,
     "single": {
-      "mean": 9.04439809296782,
+      "mean": 9.044086982424783,
       "ci95": [
-        9.004171632896306,
-        9.086412395709178
+        9.002085195114686,
+        9.086691986893058
       ],
-      "mean_minus_random9": 0.04439809296781883,
-      "one_sample_t_p": 0.03694029962540569,
+      "mean_minus_random9": 0.04408698242478403,
+      "one_sample_t_p": 0.0382460359618698,
       "ge11": 380,
       "ge12": 58,
       "ge13": 7,
       "max": 13,
-      "mean_brier": 0.240161016922292
+      "mean_brier": 0.24016249483096216
     },
     "repeat_previous": {
-      "mean": 8.97020262216925,
+      "mean": 8.970211498361632,
       "ci95": [
-        8.929380214541121,
-        9.011323003575685
+        8.92791182603515,
+        9.011915400655347
       ],
-      "one_sample_t_p": 0.15882238073697294
+      "one_sample_t_p": 0.15882237135873736
     },
     "portfolio10": {
-      "mean": 10.803933253873659,
+      "mean": 10.803693774203158,
       "ci95": [
-        10.776519666269369,
-        10.83134684147795
+        10.776578790586834,
+        10.830801310694072
       ],
-      "random_diversified_mean": 10.884517282479143,
-      "paired_difference": -0.08058402860548289,
+      "random_diversified_mean": 10.884563598450999,
+      "paired_difference": -0.08086982424784049,
       "paired_ci95": [
-        -0.10913110846245548,
-        -0.05288230035756872
+        -0.10837265415549614,
+        -0.05389216562406928
       ],
-      "paired_t_p": 1.9589864504562037e-08,
+      "paired_t_p": 1.740816793679247e-08,
       "ge11": 2163,
       "ge12": 601,
       "ge13": 53,
@@ -78,11 +78,11 @@
   },
   "final_manifest": {
     "model_version": "axion-lotofacil-0.3",
-    "next_contest": 3857,
-    "generated_at_utc": "2026-12-17T23:49:05.178720+00:00",
-    "generated_at_america_araguaina": "2026-12-17T20:49:05.211887-03:00",
-    "last_observed_contest": 3856,
-    "last_observed_date": "2026-12-16",
+    "next_contest": 3858,
+    "generated_at_utc": "2026-12-18T23:52:20.593334+00:00",
+    "generated_at_america_araguaina": "2026-12-18T20:52:20.619406-03:00",
+    "last_observed_contest": 3857,
+    "last_observed_date": "2026-12-17",
     "selected_config": {
       "name": "marg_w30_hlNone_pr100.0",
       "window": 30,
@@ -137,18 +137,18 @@
         10,
         11,
         13,
+        14,
         15,
         16,
+        17,
         18,
-        20,
-        21,
         23
       ]
     ],
     "distance_minimum": 5,
     "universe_vertices_scored": 3268760,
     "seed": 20260723,
-    "manifest_sha256_without_self_hash": "ebdd32fc97e36d35ca972bc17d09e82ac0cff949c9f114638cda7ea2c294f3be"
+    "manifest_sha256_without_self_hash": "1ea325168e33454baf5ce88bb9db9e576c2d872407cb9ff60a3378822bf2584c"
   },
   "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
   "numpy": "2.5.5",

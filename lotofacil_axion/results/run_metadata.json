@@ -1,10 +1,10 @@
 {
   "source": {
     "primary": "https://gist.githubusercontent.com/jovakf1/0efbe4f3cfde6d4308ade85178f23e1a/raw/lotofacil.txt",
-    "raw_sha256": "f98da0d614d8f5e461b51ef953e6f3b6773a0701d13c269eec0357f954d7361a",
+    "raw_sha256": "d7c21d3abf1ba03aeb62a357bd65e5b2e723606d800cc83cfb85f711492cfccb",
     "first_contest": 1,
-    "last_contest": 3857,
-    "n_contests": 3857,
+    "last_contest": 3858,
+    "n_contests": 3858,
     "official_crosscheck_count": 0
   },
   "change_points": {
@@ -16,44 +16,44 @@
     ]
   },
   "nested_summary": {
-    "n_outer_predictions": 3357,
+    "n_outer_predictions": 3358,
     "n_outer_folds": 9,
     "single": {
-      "mean": 9.044086982424783,
+      "mean": 9.04377605717689,
       "ci95": [
-        9.002085195114686,
-        9.086691986893058
+        9.002382370458607,
+        9.08636092912448
       ],
-      "mean_minus_random9": 0.04408698242478403,
-      "one_sample_t_p": 0.0382460359618698,
+      "mean_minus_random9": 0.04377605717689101,
+      "one_sample_t_p": 0.039590518529085794,
       "ge11": 380,
       "ge12": 58,
       "ge13": 7,
       "max": 13,
-      "mean_brier": 0.24016249483096216
+      "mean_brier": 0.24016280757493966
     },
     "repeat_previous": {
-      "mean": 8.970211498361632,
+      "mean": 8.970220369267421,
       "ci95": [
-        8.92791182603515,
-        9.011915400655347
+        8.928521441334128,
+        9.009536926742108
       ],
-      "one_sample_t_p": 0.15882237135873736
+      "one_sample_t_p": 0.1588223619861178
     },
     "portfolio10": {
-      "mean": 10.803693774203158,
+      "mean": 10.803752233472306,
       "ci95": [
-        10.776578790586834,
-        10.830801310694072
+        10.77575938058368,
+        10.830553901131626
       ],
-      "random_diversified_mean": 10.884563598450999,
-      "paired_difference": -0.08086982424784049,
+      "random_diversified_mean": 10.884609886837405,
+      "paired_difference": -0.08085765336509844,
       "paired_ci95": [
-        -0.10837265415549614,
-        -0.05389216562406928
+        -0.10972036926742124,
+        -0.053388921977367644
       ],
-      "paired_t_p": 1.740816793679247e-08,
-      "ge11": 2163,
+      "paired_t_p": 1.7324629192820577e-08,
+      "ge11": 2164,
       "ge12": 601,
       "ge13": 53,
       "ge14": 4,
@@ -78,11 +78,11 @@
   },
   "final_manifest": {
     "model_version": "axion-lotofacil-0.3",
-    "next_contest": 3858,
-    "generated_at_utc": "2026-12-18T23:52:20.593334+00:00",
-    "generated_at_america_araguaina": "2026-12-18T20:52:20.619406-03:00",
-    "last_observed_contest": 3857,
-    "last_observed_date": "2026-12-17",
+    "next_contest": 3859,
+    "generated_at_utc": "2026-12-19T23:20:47.371960+00:00",
+    "generated_at_america_araguaina": "2026-12-19T20:20:47.372280-03:00",
+    "last_observed_contest": 3858,
+    "last_observed_date": "2026-12-18",
     "selected_config": {
       "name": "marg_w30_hlNone_pr100.0",
       "window": 30,
@@ -93,6 +93,7 @@
       "repeat_weight": 0.0
     },
     "top_game": [
+      2,
       4,
       5,
       8,
@@ -103,7 +104,6 @@
       16,
       17,
       18,
-      20,
       21,
       22,
       23,
@@ -111,6 +111,7 @@
     ],
     "portfolio": [
       [
+        2,
         4,
         5,
         8,
@@ -121,34 +122,33 @@
         16,
         17,
         18,
-        20,
         21,
         22,
         23,
         24
       ],
       [
-        2,
         3,
         5,
-        7,
         8,
         9,
         10,
         11,
+        12,
         13,
-        14,
         15,
         16,
         17,
         18,
-        23
+        20,
+        23,
+        24
       ]
     ],
     "distance_minimum": 5,
     "universe_vertices_scored": 3268760,
     "seed": 20260723,
-    "manifest_sha256_without_self_hash": "1ea325168e33454baf5ce88bb9db9e576c2d872407cb9ff60a3378822bf2584c"
+    "manifest_sha256_without_self_hash": "960e59125d0f25a459bafed85099f999dfac03952945fff62190cb97dd3f5e80"
   },
   "python": "3.12.16 (main, Oct 26 2026, 02:48:44) [GCC 15.2.0]",
   "numpy": "2.5.5",
